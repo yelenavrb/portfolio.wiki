@@ -1,6 +1,6 @@
 # TOC
-1. [First section](First-section)
-2. [Second section](Second-section)
+1. [First section](#First-section)
+2. [Second section](#Second-section)
 ## First section
 This is a doc
 [yelenavrb@gmail.com](mailto:yelenavrb@gmail.com)
